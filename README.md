@@ -43,7 +43,7 @@ _AI session 365-day totals cover 146 days of local assistant session history (no
 | claude-opus-5-5 | 526,056 | 16.7M | 292.3M | 134,944.8M | 9,066.9M | 93.7% | 129 | 3,654.5h |
 | claude-sonnet-5-5 | 351,443 | 10.8M | 202.4M | 88,131.1M | 4,781.6M | 94.8% | 1,779 | 2,152.4h |
 | gpt-6.1-sol | 306,090 | 1,346.7M | 70.2M | 55,285.3M | 0 | 97.6% | 160 | 836.2h |
-| gpt-5.6-sol | 9,898 | 27.0M | 1.7M | 1,098.2M | 0 | 97.6% | 461 | 58.7h |
+| gpt-5.6-sol | 9,897 | 26.9M | 1.7M | 1,098.2M | 0 | 97.6% | 460 | 58.7h |
 | big-pickle | 9,080 | 37.4M | 2.1M | 646.1M | 0 | 94.5% | 8 | 90.1h |
 | gpt-6-astra | 462 | 1.3M | 106K | 8.7M | 0 | 87.0% | 8 | 1.1h |
 | gpt-6-luna | 104 | 868K | 624 | 858K | 0 | 49.7% | 1 | 0.0h |
@@ -53,9 +53,9 @@ _AI session 365-day totals cover 146 days of local assistant session history (no
 | gpt-5.5 | 18 | 45K | 1K | 303K | 0 | 86.9% | 3 | 0.0h |
 | claude-sonnet-4-6 | 9 | 17 | 1K | 170K | 135K | 55.7% | 4 | 0.0h |
 | qwen2.5-coder-7b | 6 | 102K | 102 | 18 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **1,203,290** | **1,442.6M** | **569.1M** | **280,116.5M** | **13,849.0M** | **94.8%** | **2,543** | **6,793.5h** |
+| **Total** | **1,203,289** | **1,442.6M** | **569.1M** | **280,116.5M** | **13,849.0M** | **94.8%** | **2,542** | **6,793.5h** |
 
-_295,977.4M total tokens processed. 94.8% cache hit rate._
+_295,977.3M total tokens processed. 94.8% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -223,7 +223,7 @@ _466,349.1M total tokens processed. 95.3% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-02 08:45 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-02 09:45 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

@@ -40,10 +40,10 @@ _AI session 365-day totals cover 147 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 505,942 | 16.4M | 283.5M | 129,503.2M | 8,491.2M | 93.8% | 129 | 3,402.0h |
+| claude-opus-5-5 | 504,148 | 16.3M | 282.7M | 128,987.4M | 8,463.6M | 93.8% | 129 | 3,394.8h |
 | claude-sonnet-5-5 | 370,655 | 11.2M | 210.8M | 90,449.0M | 4,992.6M | 94.8% | 1,891 | 2,214.6h |
 | gpt-6.1-sol | 254,550 | 1,158.0M | 56.7M | 46,470.6M | 0 | 97.6% | 139 | 691.5h |
-| gpt-5.6-sol | 10,168 | 27.3M | 1.8M | 1,124.0M | 0 | 97.6% | 408 | 60.0h |
+| gpt-5.6-sol | 10,165 | 27.3M | 1.8M | 1,124.0M | 0 | 97.6% | 405 | 60.0h |
 | big-pickle | 9,080 | 37.4M | 2.1M | 646.1M | 0 | 94.5% | 8 | 90.1h |
 | gpt-6-luna | 104 | 868K | 624 | 858K | 0 | 49.7% | 1 | 0.0h |
 | qwen3.5:9b | 75 | 1.3M | 6K | 223K | 0 | 14.4% | 2 | 0.4h |
@@ -54,9 +54,9 @@ _AI session 365-day totals cover 147 days of local assistant session history (no
 | gpt-6-astra | 7 | 89K | 3K | 0 | 0 | 0.0% | 7 | 0.1h |
 | qwen2.5-coder-7b | 6 | 102K | 102 | 18 | 0 | 0.0% | 1 | 0.0h |
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
-| **Total** | **1,150,667** | **1,253.3M** | **555.0M** | **268,195.1M** | **13,484.5M** | **94.8%** | **2,581** | **6,458.8h** |
+| **Total** | **1,148,870** | **1,253.2M** | **554.3M** | **267,679.3M** | **13,456.9M** | **94.8%** | **2,578** | **6,451.6h** |
 
-_283,488.0M total tokens processed. 94.8% cache hit rate._
+_282,943.8M total tokens processed. 94.8% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -225,7 +225,7 @@ _472,634.6M total tokens processed. 95.3% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-03 21:24 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-03 22:24 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

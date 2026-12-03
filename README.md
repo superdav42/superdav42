@@ -40,10 +40,10 @@ _AI session 365-day totals cover 146 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 512,812 | 16.4M | 286.7M | 131,640.7M | 8,772.0M | 93.7% | 130 | 3,490.4h |
+| claude-opus-5-5 | 511,361 | 16.4M | 286.2M | 131,296.4M | 8,687.4M | 93.8% | 130 | 3,478.9h |
 | claude-sonnet-5-5 | 369,128 | 10.9M | 209.6M | 89,796.7M | 4,909.6M | 94.8% | 1,850 | 2,209.6h |
-| gpt-6.1-sol | 288,785 | 1,298.6M | 65.8M | 52,665.0M | 0 | 97.6% | 147 | 787.9h |
-| gpt-5.6-sol | 9,958 | 26.9M | 1.7M | 1,109.1M | 0 | 97.6% | 425 | 59.1h |
+| gpt-6.1-sol | 286,101 | 1,274.2M | 65.2M | 52,433.3M | 0 | 97.6% | 147 | 781.8h |
+| gpt-5.6-sol | 9,957 | 26.9M | 1.7M | 1,109.1M | 0 | 97.6% | 424 | 59.1h |
 | big-pickle | 9,080 | 37.4M | 2.1M | 646.1M | 0 | 94.5% | 8 | 90.1h |
 | gpt-6-luna | 104 | 868K | 624 | 858K | 0 | 49.7% | 1 | 0.0h |
 | qwen3.5:9b | 75 | 1.3M | 6K | 223K | 0 | 14.4% | 2 | 0.4h |
@@ -53,9 +53,9 @@ _AI session 365-day totals cover 146 days of local assistant session history (no
 | claude-sonnet-4-6 | 9 | 17 | 1K | 170K | 135K | 55.7% | 4 | 0.0h |
 | gpt-6-astra | 7 | 89K | 3K | 0 | 0 | 0.0% | 7 | 0.1h |
 | qwen2.5-coder-7b | 6 | 102K | 102 | 18 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **1,190,031** | **1,393.1M** | **566.2M** | **275,859.7M** | **13,682.1M** | **94.8%** | **2,565** | **6,637.8h** |
+| **Total** | **1,185,895** | **1,368.7M** | **565.0M** | **275,283.8M** | **13,597.5M** | **94.8%** | **2,564** | **6,620.1h** |
 
-_291,501.2M total tokens processed. 94.8% cache hit rate._
+_290,815.1M total tokens processed. 94.8% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -223,7 +223,7 @@ _469,876.2M total tokens processed. 95.3% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-03 05:24 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-03 06:24 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

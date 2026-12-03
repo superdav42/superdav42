@@ -26,7 +26,7 @@
 | Worker/headless AI generation | 7.5h | 56.1h | 334.3h | 1125.1h |
 | Additive observed work | 7.5h | 56.6h | 352.8h | 2,984.9h |
 | Interactive sessions | 7 | 29 | 116 | 3,580 |
-| Worker sessions | 175 | 728 | 2,595 | 13,912 |
+| Worker sessions | 178 | 731 | 2,598 | 13,915 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Input sampling began 2026-11-04 (27.6 of 28 days sampled); earlier days are not counted. Latest sample measured: terminal input only; no desktop session on this host. *365-day estimate uses observed calendar coverage._
 
@@ -40,10 +40,10 @@ _AI session 365-day totals cover 146 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 514,552 | 16.4M | 287.6M | 132,296.5M | 8,820.8M | 93.7% | 130 | 3,501.8h |
-| claude-sonnet-5-5 | 369,125 | 10.9M | 209.6M | 89,796.6M | 4,909.6M | 94.8% | 1,847 | 2,209.6h |
-| gpt-6.1-sol | 289,085 | 1,300.0M | 65.8M | 52,669.3M | 0 | 97.6% | 147 | 788.2h |
-| gpt-5.6-sol | 9,960 | 27.0M | 1.7M | 1,109.1M | 0 | 97.6% | 427 | 59.1h |
+| claude-opus-5-5 | 512,812 | 16.4M | 286.7M | 131,640.7M | 8,772.0M | 93.7% | 130 | 3,490.4h |
+| claude-sonnet-5-5 | 369,128 | 10.9M | 209.6M | 89,796.7M | 4,909.6M | 94.8% | 1,850 | 2,209.6h |
+| gpt-6.1-sol | 288,785 | 1,298.6M | 65.8M | 52,665.0M | 0 | 97.6% | 147 | 787.9h |
+| gpt-5.6-sol | 9,958 | 26.9M | 1.7M | 1,109.1M | 0 | 97.6% | 425 | 59.1h |
 | big-pickle | 9,080 | 37.4M | 2.1M | 646.1M | 0 | 94.5% | 8 | 90.1h |
 | gpt-6-luna | 104 | 868K | 624 | 858K | 0 | 49.7% | 1 | 0.0h |
 | qwen3.5:9b | 75 | 1.3M | 6K | 223K | 0 | 14.4% | 2 | 0.4h |
@@ -53,9 +53,9 @@ _AI session 365-day totals cover 146 days of local assistant session history (no
 | claude-sonnet-4-6 | 9 | 17 | 1K | 170K | 135K | 55.7% | 4 | 0.0h |
 | gpt-6-astra | 7 | 89K | 3K | 0 | 0 | 0.0% | 7 | 0.1h |
 | qwen2.5-coder-7b | 6 | 102K | 102 | 18 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **1,192,070** | **1,394.6M** | **567.1M** | **276,519.8M** | **13,730.9M** | **94.8%** | **2,564** | **6,649.5h** |
+| **Total** | **1,190,031** | **1,393.1M** | **566.2M** | **275,859.7M** | **13,682.1M** | **94.8%** | **2,565** | **6,637.8h** |
 
-_292,212.5M total tokens processed. 94.8% cache hit rate._
+_291,501.2M total tokens processed. 94.8% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -63,7 +63,7 @@ _292,212.5M total tokens processed. 94.8% cache hit rate._
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-opus-5-5 | 779,752 | 19.8M | 428.4M | 215,622.9M | 12,977.1M | 94.3% | 218 | 5,149.9h |
 | gpt-6.1-sol | 526,474 | 2,036.8M | 124.5M | 95,769.9M | 0 | 97.9% | 493 | 1,555.7h |
-| claude-sonnet-5-5 | 401,614 | 11.0M | 227.1M | 95,036.0M | 5,267.9M | 94.7% | 1,967 | 2,412.3h |
+| claude-sonnet-5-5 | 401,617 | 11.0M | 227.1M | 95,036.1M | 5,267.9M | 94.7% | 1,970 | 2,412.3h |
 | gpt-5.6-sol | 197,609 | 894.9M | 42.3M | 25,468.1M | 0 | 96.6% | 1,795 | 1,181.6h |
 | gpt-5.6-terra | 68,042 | 576.7M | 16.0M | 5,616.9M | 0 | 90.7% | 6,762 | 360.0h |
 | gpt-5.5 | 37,657 | 170.4M | 8.9M | 2,437.5M | 0 | 93.5% | 1,416 | 165.1h |
@@ -84,9 +84,9 @@ _292,212.5M total tokens processed. 94.8% cache hit rate._
 | qwen2.5-coder-7b | 6 | 102K | 102 | 18 | 0 | 0.0% | 1 | 0.0h |
 | gpt-5.4-mini | 5 | 65K | 270 | 0 | 0 | 0.0% | 5 | 0.0h |
 | gpt-5.6 | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
-| **Total** | **2,054,811** | **3,904.0M** | **857.6M** | **446,846.2M** | **18,268.3M** | **95.3%** | **16,689** | **11,106.7h** |
+| **Total** | **2,054,814** | **3,904.0M** | **857.6M** | **446,846.2M** | **18,268.3M** | **95.3%** | **16,692** | **11,106.7h** |
 
-_469,876.1M total tokens processed. 95.3% cache hit rate._
+_469,876.2M total tokens processed. 95.3% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -223,7 +223,7 @@ _469,876.1M total tokens processed. 95.3% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-03 04:24 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-03 05:24 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

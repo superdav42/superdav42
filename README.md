@@ -40,11 +40,11 @@ _AI session 365-day totals cover 149 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 450,898 | 12.1M | 256.5M | 108,458.1M | 7,564.3M | 93.5% | 125 | 3,071.3h |
+| claude-opus-5-5 | 450,034 | 12.1M | 256.2M | 108,163.5M | 7,528.2M | 93.5% | 125 | 3,064.6h |
 | claude-sonnet-5-5 | 376,666 | 11.6M | 213.7M | 91,091.1M | 5,056.9M | 94.7% | 1,908 | 2,245.1h |
-| gpt-6.1-sol | 128,730 | 699.8M | 28.0M | 20,134.5M | 0 | 96.6% | 93 | 325.3h |
+| gpt-6.1-sol | 123,561 | 676.5M | 26.7M | 19,074.1M | 0 | 96.6% | 90 | 309.9h |
 | big-pickle | 10,382 | 40.2M | 2.4M | 732.3M | 0 | 94.8% | 13 | 93.2h |
-| gpt-5.6-sol | 8,842 | 24.6M | 1.6M | 947.5M | 0 | 97.5% | 320 | 50.4h |
+| gpt-5.6-sol | 8,702 | 24.3M | 1.6M | 936.4M | 0 | 97.5% | 318 | 49.9h |
 | baidu/ernie-5.5-flash-preview:free | 145 | 1.3M | 41K | 8.6M | 0 | 86.4% | 1 | 0.3h |
 | gpt-6-luna | 104 | 868K | 624 | 858K | 0 | 49.7% | 1 | 0.0h |
 | qwen3.5:9b | 75 | 1.3M | 6K | 223K | 0 | 14.4% | 2 | 0.4h |
@@ -55,9 +55,9 @@ _AI session 365-day totals cover 149 days of local assistant session history (no
 | gpt-6-astra | 6 | 73K | 3K | 0 | 0 | 0.0% | 6 | 0.0h |
 | qwen2.5-coder-7b | 6 | 102K | 102 | 18 | 0 | 0.0% | 1 | 0.0h |
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
-| **Total** | **975,927** | **792.6M** | **502.5M** | **221,374.2M** | **12,621.8M** | **94.3%** | **2,471** | **5,786.3h** |
+| **Total** | **969,754** | **769.0M** | **500.9M** | **220,008.1M** | **12,585.7M** | **94.3%** | **2,466** | **5,763.5h** |
 
-_235,291.3M total tokens processed. 94.3% cache hit rate._
+_233,863.8M total tokens processed. 94.3% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -227,7 +227,7 @@ _476,837.2M total tokens processed. 95.3% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-05 16:24 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-05 17:24 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

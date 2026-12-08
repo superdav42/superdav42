@@ -26,7 +26,7 @@
 | Worker/headless AI generation | 7.5h | 43.0h | 261.1h | 1160.6h |
 | Additive observed work | 7.7h | 45.2h | 267.1h | 3,022.7h |
 | Interactive sessions | 12 | 25 | 113 | 3,598 |
-| Worker sessions | 136 | 650 | 2,452 | 14,384 |
+| Worker sessions | 139 | 653 | 2,455 | 14,387 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -40,10 +40,10 @@ _AI session 365-day totals cover 152 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 410,894 | 11.2M | 233.6M | 93,573.7M | 6,434.7M | 93.6% | 133 | 2,768.8h |
-| claude-sonnet-5-5 | 391,398 | 12.0M | 220.6M | 92,970.8M | 5,106.3M | 94.8% | 2,103 | 2,348.4h |
+| claude-opus-5-5 | 411,739 | 11.4M | 234.0M | 94,026.4M | 6,388.2M | 93.6% | 133 | 2,748.9h |
+| claude-sonnet-5-5 | 391,401 | 12.0M | 220.6M | 92,970.9M | 5,106.4M | 94.8% | 2,106 | 2,348.4h |
 | big-pickle | 10,382 | 40.2M | 2.4M | 732.3M | 0 | 94.8% | 13 | 93.2h |
-| gpt-5.6-sol | 4,837 | 15.0M | 1.0M | 430.4M | 0 | 96.6% | 163 | 24.1h |
+| gpt-5.6-sol | 4,834 | 15.0M | 1.0M | 430.3M | 0 | 96.6% | 160 | 24.1h |
 | gpt-6.1-sol | 3,158 | 13.7M | 387K | 426.7M | 0 | 96.9% | 9 | 3.9h |
 | baidu/ernie-5.5-flash-preview:free | 145 | 1.3M | 41K | 8.6M | 0 | 86.4% | 1 | 0.3h |
 | qwen3.5:9b | 75 | 1.3M | 6K | 223K | 0 | 14.4% | 2 | 0.4h |
@@ -54,17 +54,17 @@ _AI session 365-day totals cover 152 days of local assistant session history (no
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
 | gpt-6-astra | 4 | 42K | 2K | 0 | 0 | 0.0% | 4 | 0.0h |
 | gpt-5.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **820,962** | **95.4M** | **458.1M** | **188,143.5M** | **11,541.7M** | **94.2%** | **2,436** | **5,239.3h** |
+| **Total** | **821,807** | **95.5M** | **458.6M** | **188,596.3M** | **11,495.3M** | **94.2%** | **2,436** | **5,219.4h** |
 
-_200,238.9M total tokens processed. 94.2% cache hit rate._
+_200,645.8M total tokens processed. 94.2% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 841,885 | 21.3M | 460.1M | 226,219.1M | 13,446.8M | 94.4% | 254 | 5,440.1h |
+| claude-opus-5-5 | 844,790 | 21.4M | 461.3M | 226,961.1M | 13,484.9M | 94.4% | 254 | 5,454.0h |
 | gpt-6.1-sol | 526,474 | 2,036.8M | 124.5M | 95,769.9M | 0 | 97.9% | 493 | 1,555.7h |
-| claude-sonnet-5-5 | 427,731 | 12.1M | 239.8M | 98,547.3M | 5,530.7M | 94.7% | 2,348 | 2,572.2h |
+| claude-sonnet-5-5 | 427,734 | 12.1M | 239.8M | 98,547.3M | 5,530.7M | 94.7% | 2,351 | 2,572.2h |
 | gpt-5.6-sol | 199,121 | 899.3M | 42.5M | 25,591.3M | 0 | 96.6% | 1,835 | 1,188.9h |
 | gpt-5.6-terra | 68,042 | 576.7M | 16.0M | 5,616.9M | 0 | 90.7% | 6,762 | 360.0h |
 | gpt-5.5 | 37,657 | 170.4M | 8.9M | 2,437.5M | 0 | 93.5% | 1,416 | 165.1h |
@@ -87,9 +87,9 @@ _200,238.9M total tokens processed. 94.2% cache hit rate._
 | gpt-5.4-mini | 5 | 65K | 270 | 0 | 0 | 0.0% | 5 | 0.0h |
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
 | gpt-5.6 | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
-| **Total** | **2,146,025** | **3,915.2M** | **902.6M** | **461,171.7M** | **19,001.0M** | **95.3%** | **17,151** | **11,567.6h** |
+| **Total** | **2,148,933** | **3,915.4M** | **903.9M** | **461,913.7M** | **19,039.1M** | **95.3%** | **17,154** | **11,581.5h** |
 
-_484,990.6M total tokens processed. 95.3% cache hit rate._
+_485,772.1M total tokens processed. 95.3% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -226,7 +226,7 @@ _484,990.6M total tokens processed. 95.3% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-08 22:25 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-08 23:25 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

@@ -26,7 +26,7 @@
 | Worker/headless AI generation | 12.5h | 49.7h | 268.0h | 2454.8h |
 | Additive observed work | 12.5h | 49.7h | 268.0h | 2,454.8h |
 | Interactive sessions | 0 | 0 | 0 | 0 |
-| Worker sessions | 77 | 580 | 2,268 | 17,175 |
+| Worker sessions | 78 | 581 | 2,269 | 17,176 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Latest sample measured: terminal input only; no desktop session on this host. *365-day estimate uses observed calendar coverage._
 
@@ -40,12 +40,12 @@ _AI session 365-day totals cover 153 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 416,108 | 11.0M | 233.1M | 93,052.4M | 6,315.9M | 93.6% | 142 | 2,736.1h |
-| claude-sonnet-5-5 | 390,014 | 11.2M | 220.4M | 92,912.4M | 5,104.3M | 94.8% | 2,096 | 2,347.2h |
+| claude-opus-5-5 | 402,876 | 11.0M | 228.2M | 91,494.6M | 6,271.9M | 93.6% | 142 | 2,674.3h |
+| claude-sonnet-5-5 | 390,012 | 11.2M | 220.4M | 92,912.4M | 5,104.3M | 94.8% | 2,094 | 2,347.2h |
 | big-pickle | 11,362 | 42.2M | 2.6M | 792.0M | 0 | 94.9% | 14 | 95.7h |
 | gpt-5.6-sol | 4,567 | 13.9M | 951K | 411.8M | 0 | 96.7% | 119 | 23.2h |
-| gpt-6.1-sol | 1,803 | 11.2M | 264K | 369.4M | 0 | 97.0% | 8 | 3.0h |
 | claude-sonnet-4-6 | 1,035 | 1K | 863K | 109.3M | 3.7M | 96.6% | 7 | 8.1h |
+| gpt-6.1-sol | 429 | 829K | 78K | 88.8M | 0 | 99.1% | 7 | 1.2h |
 | baidu/ernie-5.5-flash-preview:free | 145 | 1.3M | 41K | 8.6M | 0 | 86.4% | 1 | 0.3h |
 | qwen3.5:9b | 75 | 1.3M | 6K | 223K | 0 | 14.4% | 2 | 0.4h |
 | qwen3.5-9b | 29 | 251K | 2K | 324K | 0 | 56.3% | 2 | 0.0h |
@@ -54,15 +54,15 @@ _AI session 365-day totals cover 153 days of local assistant session history (no
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
 | gpt-6-astra | 4 | 42K | 2K | 0 | 0 | 0.0% | 4 | 0.0h |
 | gpt-5.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **825,171** | **92.9M** | **458.3M** | **187,656.8M** | **11,424.5M** | **94.2%** | **2,396** | **5,214.1h** |
+| **Total** | **810,563** | **82.5M** | **453.2M** | **185,818.4M** | **11,380.5M** | **94.2%** | **2,393** | **5,150.5h** |
 
-_199,632.7M total tokens processed. 94.2% cache hit rate._
+_197,734.7M total tokens processed. 94.2% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 860,240 | 21.6M | 468.5M | 230,067.5M | 13,693.0M | 94.4% | 264 | 5,515.7h |
+| claude-opus-5-5 | 860,473 | 21.6M | 468.7M | 230,111.9M | 13,697.2M | 94.4% | 265 | 5,516.6h |
 | gpt-6.1-sol | 526,474 | 2,036.8M | 124.5M | 95,769.9M | 0 | 97.9% | 493 | 1,555.7h |
 | claude-sonnet-5-5 | 429,694 | 12.1M | 241.1M | 98,714.3M | 5,548.6M | 94.7% | 2,358 | 2,582.4h |
 | gpt-5.6-sol | 199,121 | 899.3M | 42.5M | 25,591.3M | 0 | 96.6% | 1,835 | 1,188.9h |
@@ -87,9 +87,9 @@ _199,632.7M total tokens processed. 94.2% cache hit rate._
 | gpt-5.4-mini | 5 | 65K | 270 | 0 | 0 | 0.0% | 5 | 0.0h |
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
 | gpt-5.6 | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
-| **Total** | **2,168,349** | **3,917.5M** | **913.4M** | **465,355.9M** | **19,268.8M** | **95.3%** | **17,175** | **11,663.8h** |
+| **Total** | **2,168,582** | **3,917.5M** | **913.6M** | **465,400.2M** | **19,272.9M** | **95.3%** | **17,176** | **11,664.8h** |
 
-_489,455.8M total tokens processed. 95.3% cache hit rate._
+_489,504.4M total tokens processed. 95.3% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -226,7 +226,7 @@ _489,455.8M total tokens processed. 95.3% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-09 21:25 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-09 22:25 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

@@ -26,7 +26,7 @@
 | Worker/headless AI generation | 3.6h | 58.8h | 262.9h | 1211.9h |
 | Additive observed work | 3.6h | 60.6h | 268.7h | 3,075.6h |
 | Interactive sessions | 8 | 42 | 135 | 3,627 |
-| Worker sessions | 154 | 548 | 2,330 | 14,790 |
+| Worker sessions | 158 | 552 | 2,334 | 14,794 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -40,9 +40,9 @@ _AI session 365-day totals cover 158 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 378,638 | 10.6M | 212.7M | 85,870.7M | 5,620.6M | 93.8% | 150 | 2,464.7h |
-| claude-sonnet-5-5 | 309,971 | 10.4M | 172.0M | 70,325.3M | 3,622.9M | 95.1% | 2,029 | 1,827.0h |
-| big-pickle | 5,724 | 13.6M | 1.3M | 406.2M | 0 | 96.7% | 13 | 78.5h |
+| claude-opus-5-5 | 379,240 | 10.6M | 212.9M | 85,921.5M | 5,623.6M | 93.8% | 150 | 2,466.6h |
+| claude-sonnet-5-5 | 309,826 | 10.4M | 171.9M | 70,284.8M | 3,618.9M | 95.1% | 2,031 | 1,826.3h |
+| big-pickle | 5,640 | 12.3M | 1.3M | 398.7M | 0 | 97.0% | 12 | 77.9h |
 | gpt-5.6-sol | 5,378 | 17.3M | 1.1M | 501.2M | 0 | 96.7% | 127 | 26.9h |
 | flint-v1.1-free | 1,126 | 11.1M | 836K | 72.6M | 0 | 86.7% | 2 | 4.8h |
 | claude-sonnet-4-6 | 1,035 | 1K | 863K | 109.3M | 3.7M | 96.6% | 7 | 8.1h |
@@ -52,17 +52,17 @@ _AI session 365-day totals cover 158 days of local assistant session history (no
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
 | gpt-6-astra | 4 | 42K | 2K | 0 | 0 | 0.0% | 4 | 0.0h |
 | gpt-5.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **702,117** | **66.0M** | **389.0M** | **157,294.8M** | **9,247.4M** | **94.4%** | **2,327** | **4,410.6h** |
+| **Total** | **702,490** | **64.7M** | **389.2M** | **157,297.6M** | **9,246.5M** | **94.4%** | **2,328** | **4,411.4h** |
 
-_166,997.4M total tokens processed. 94.4% cache hit rate._
+_166,998.2M total tokens processed. 94.4% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 899,890 | 22.4M | 488.0M | 238,122.3M | 14,244.6M | 94.3% | 292 | 5,754.4h |
+| claude-opus-5-5 | 900,492 | 22.4M | 488.3M | 238,173.2M | 14,247.6M | 94.3% | 292 | 5,756.3h |
 | gpt-6.1-sol | 526,474 | 2,036.8M | 124.5M | 95,769.9M | 0 | 97.9% | 493 | 1,555.7h |
-| claude-sonnet-5-5 | 448,752 | 13.0M | 250.4M | 101,791.7M | 5,771.0M | 94.6% | 2,672 | 2,709.2h |
+| claude-sonnet-5-5 | 448,755 | 13.0M | 250.4M | 101,791.8M | 5,771.1M | 94.6% | 2,675 | 2,709.2h |
 | gpt-5.6-sol | 200,182 | 903.5M | 42.8M | 25,689.7M | 0 | 96.6% | 1,860 | 1,193.2h |
 | gpt-5.6-terra | 68,042 | 576.7M | 16.0M | 5,616.9M | 0 | 90.7% | 6,762 | 360.0h |
 | gpt-5.5 | 37,657 | 170.4M | 8.9M | 2,437.5M | 0 | 93.5% | 1,416 | 165.1h |
@@ -86,9 +86,9 @@ _166,997.4M total tokens processed. 94.4% cache hit rate._
 | gpt-5.4-mini | 5 | 65K | 270 | 0 | 0 | 0.0% | 5 | 0.0h |
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
 | gpt-5.6 | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
-| **Total** | **2,230,804** | **3,937.2M** | **943.9M** | **476,777.7M** | **20,042.8M** | **95.2%** | **17,544** | **12,045.6h** |
+| **Total** | **2,231,409** | **3,937.2M** | **944.1M** | **476,828.6M** | **20,045.8M** | **95.2%** | **17,547** | **12,047.5h** |
 
-_501,701.6M total tokens processed. 95.2% cache hit rate._
+_501,755.9M total tokens processed. 95.2% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -225,7 +225,7 @@ _501,701.6M total tokens processed. 95.2% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-15 05:26 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-15 06:26 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

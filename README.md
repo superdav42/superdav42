@@ -26,7 +26,7 @@
 | Worker/headless AI generation | 3.6h | 58.8h | 262.9h | 1211.9h |
 | Additive observed work | 3.6h | 60.6h | 268.7h | 3,075.6h |
 | Interactive sessions | 8 | 42 | 135 | 3,627 |
-| Worker sessions | 123 | 517 | 2,300 | 14,760 |
+| Worker sessions | 128 | 522 | 2,305 | 14,765 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -40,10 +40,10 @@ _AI session 365-day totals cover 158 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 376,229 | 10.6M | 211.7M | 85,515.7M | 5,600.9M | 93.8% | 145 | 2,447.4h |
-| claude-sonnet-5-5 | 311,289 | 10.4M | 172.9M | 70,842.1M | 3,681.0M | 95.0% | 2,019 | 1,835.3h |
+| claude-opus-5-5 | 377,252 | 10.6M | 212.1M | 85,681.5M | 5,605.4M | 93.8% | 146 | 2,454.3h |
+| claude-sonnet-5-5 | 310,868 | 10.4M | 172.5M | 70,640.7M | 3,674.9M | 95.0% | 2,022 | 1,832.4h |
 | big-pickle | 8,920 | 25.3M | 2.0M | 583.7M | 0 | 95.8% | 14 | 91.8h |
-| gpt-5.6-sol | 5,279 | 16.8M | 1.1M | 491.3M | 0 | 96.7% | 126 | 26.4h |
+| gpt-5.6-sol | 5,367 | 17.3M | 1.1M | 500.4M | 0 | 96.6% | 127 | 26.8h |
 | flint-v1.1-free | 1,126 | 11.1M | 836K | 72.6M | 0 | 86.7% | 2 | 4.8h |
 | claude-sonnet-4-6 | 1,035 | 1K | 863K | 109.3M | 3.7M | 96.6% | 7 | 8.1h |
 | baidu/ernie-5.5-flash-preview:free | 145 | 1.3M | 41K | 8.6M | 0 | 86.4% | 1 | 0.3h |
@@ -54,18 +54,18 @@ _AI session 365-day totals cover 158 days of local assistant session history (no
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
 | gpt-6-astra | 4 | 42K | 2K | 0 | 0 | 0.0% | 4 | 0.0h |
 | gpt-5.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **704,158** | **77.6M** | **389.5M** | **157,624.6M** | **9,285.9M** | **94.4%** | **2,314** | **4,414.7h** |
+| **Total** | **704,848** | **78.1M** | **389.6M** | **157,598.0M** | **9,284.3M** | **94.4%** | **2,319** | **4,418.9h** |
 
-_167,377.8M total tokens processed. 94.4% cache hit rate._
+_167,350.1M total tokens processed. 94.4% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 897,487 | 22.4M | 487.0M | 237,768.6M | 14,224.9M | 94.3% | 287 | 5,737.2h |
+| claude-opus-5-5 | 898,504 | 22.4M | 487.5M | 237,933.2M | 14,229.4M | 94.3% | 288 | 5,744.0h |
 | gpt-6.1-sol | 526,474 | 2,036.8M | 124.5M | 95,769.9M | 0 | 97.9% | 493 | 1,555.7h |
-| claude-sonnet-5-5 | 448,548 | 13.0M | 250.4M | 101,781.2M | 5,770.0M | 94.6% | 2,651 | 2,708.5h |
-| gpt-5.6-sol | 200,083 | 903.1M | 42.8M | 25,679.8M | 0 | 96.6% | 1,859 | 1,192.8h |
+| claude-sonnet-5-5 | 448,557 | 13.0M | 250.4M | 101,781.4M | 5,770.2M | 94.6% | 2,654 | 2,708.5h |
+| gpt-5.6-sol | 200,171 | 903.5M | 42.8M | 25,688.9M | 0 | 96.6% | 1,860 | 1,193.2h |
 | gpt-5.6-terra | 68,042 | 576.7M | 16.0M | 5,616.9M | 0 | 90.7% | 6,762 | 360.0h |
 | gpt-5.5 | 37,657 | 170.4M | 8.9M | 2,437.5M | 0 | 93.5% | 1,416 | 165.1h |
 | gpt-6-astra | 15,861 | 63.5M | 4.1M | 2,407.3M | 0 | 97.4% | 71 | 107.3h |
@@ -88,9 +88,9 @@ _167,377.8M total tokens processed. 94.4% cache hit rate._
 | gpt-5.4-mini | 5 | 65K | 270 | 0 | 0 | 0.0% | 5 | 0.0h |
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
 | gpt-5.6 | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
-| **Total** | **2,228,098** | **3,936.7M** | **942.8M** | **476,403.6M** | **20,022.0M** | **95.2%** | **17,517** | **12,027.2h** |
+| **Total** | **2,229,212** | **3,937.1M** | **943.2M** | **476,577.4M** | **20,026.7M** | **95.2%** | **17,522** | **12,034.5h** |
 
-_501,305.2M total tokens processed. 95.2% cache hit rate._
+_501,484.7M total tokens processed. 95.2% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -227,7 +227,7 @@ _501,305.2M total tokens processed. 95.2% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-14 23:26 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-15 00:26 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

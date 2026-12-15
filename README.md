@@ -26,7 +26,7 @@
 | Worker/headless AI generation | 12.9h | 64.2h | 264.7h | 1224.8h |
 | Additive observed work | 13.0h | 65.9h | 270.5h | 3,088.5h |
 | Interactive sessions | 7 | 32 | 131 | 3,627 |
-| Worker sessions | 90 | 471 | 2,253 | 14,795 |
+| Worker sessions | 94 | 475 | 2,257 | 14,799 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -43,7 +43,7 @@ _AI session 365-day totals cover 159 days of local assistant session history (no
 | claude-opus-5-5 | 379,277 | 10.6M | 213.0M | 85,926.1M | 5,624.2M | 93.8% | 150 | 2,468.2h |
 | claude-sonnet-5-5 | 309,826 | 10.4M | 171.9M | 70,284.8M | 3,618.9M | 95.1% | 2,031 | 1,826.3h |
 | big-pickle | 5,640 | 12.3M | 1.3M | 398.7M | 0 | 97.0% | 12 | 77.9h |
-| gpt-5.6-sol | 5,408 | 17.4M | 1.1M | 502.8M | 0 | 96.6% | 128 | 27.0h |
+| gpt-5.6-sol | 5,418 | 17.4M | 1.1M | 503.6M | 0 | 96.7% | 128 | 27.0h |
 | flint-v1.1-free | 1,126 | 11.1M | 836K | 72.6M | 0 | 86.7% | 2 | 4.8h |
 | claude-sonnet-4-6 | 1,035 | 1K | 863K | 109.3M | 3.7M | 96.6% | 7 | 8.1h |
 | baidu/ernie-5.5-flash-preview:free | 145 | 1.3M | 41K | 8.6M | 0 | 86.4% | 1 | 0.3h |
@@ -52,9 +52,9 @@ _AI session 365-day totals cover 159 days of local assistant session history (no
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
 | gpt-6-astra | 4 | 42K | 2K | 0 | 0 | 0.0% | 4 | 0.0h |
 | gpt-5.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **702,557** | **64.8M** | **389.2M** | **157,303.8M** | **9,247.1M** | **94.4%** | **2,329** | **4,413.1h** |
+| **Total** | **702,567** | **64.8M** | **389.2M** | **157,304.5M** | **9,247.1M** | **94.4%** | **2,329** | **4,413.2h** |
 
-_167,005.0M total tokens processed. 94.4% cache hit rate._
+_167,005.8M total tokens processed. 94.4% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -62,8 +62,8 @@ _167,005.0M total tokens processed. 94.4% cache hit rate._
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-opus-5-5 | 900,529 | 22.4M | 488.3M | 238,177.7M | 14,248.2M | 94.3% | 292 | 5,758.0h |
 | gpt-6.1-sol | 526,474 | 2,036.8M | 124.5M | 95,769.9M | 0 | 97.9% | 493 | 1,555.7h |
-| claude-sonnet-5-5 | 448,755 | 13.0M | 250.4M | 101,791.8M | 5,771.1M | 94.6% | 2,675 | 2,709.2h |
-| gpt-5.6-sol | 200,212 | 903.6M | 42.8M | 25,691.3M | 0 | 96.6% | 1,861 | 1,193.3h |
+| claude-sonnet-5-5 | 448,758 | 13.0M | 250.4M | 101,791.8M | 5,771.1M | 94.6% | 2,678 | 2,709.2h |
+| gpt-5.6-sol | 200,222 | 903.6M | 42.8M | 25,692.0M | 0 | 96.6% | 1,861 | 1,193.4h |
 | gpt-5.6-terra | 68,042 | 576.7M | 16.0M | 5,616.9M | 0 | 90.7% | 6,762 | 360.0h |
 | gpt-5.5 | 37,657 | 170.4M | 8.9M | 2,437.5M | 0 | 93.5% | 1,416 | 165.1h |
 | gpt-6-astra | 15,861 | 63.5M | 4.1M | 2,407.3M | 0 | 97.4% | 71 | 107.3h |
@@ -86,9 +86,9 @@ _167,005.0M total tokens processed. 94.4% cache hit rate._
 | gpt-5.4-mini | 5 | 65K | 270 | 0 | 0 | 0.0% | 5 | 0.0h |
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
 | gpt-5.6 | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
-| **Total** | **2,231,476** | **3,937.2M** | **944.1M** | **476,834.7M** | **20,046.4M** | **95.2%** | **17,548** | **12,049.3h** |
+| **Total** | **2,231,489** | **3,937.2M** | **944.1M** | **476,835.6M** | **20,046.4M** | **95.2%** | **17,551** | **12,049.3h** |
 
-_501,762.7M total tokens processed. 95.2% cache hit rate._
+_501,763.5M total tokens processed. 95.2% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -225,7 +225,7 @@ _501,762.7M total tokens processed. 95.2% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-15 07:26 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-15 08:26 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

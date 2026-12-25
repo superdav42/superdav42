@@ -19,14 +19,14 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Input activity (Linux) | 0h | 2.1h | 7.3h | ~152h* |
-| Interactive human attention | 0.3h | 1.8h | 1.9h | 374.8h |
-| Interactive AI generation | 0.1h | 1.2h | 4.8h | 1337.7h |
+| Input activity (Linux) | 0h | 1.6h | 7.3h | ~149h* |
+| Interactive human attention | 0.0h | 1.8h | 1.9h | 374.8h |
+| Interactive AI generation | 0.1h | 1.3h | 4.9h | 1337.8h |
 | Worker-classified human attention | 0.0h | 1.6h | 2.3h | 191.8h |
-| Worker/headless AI generation | 7.2h | 101.5h | 256.2h | 1344.5h |
-| Additive observed work | 7.6h | 106.3h | 265.2h | 3,213.0h |
-| Interactive sessions | 4 | 43 | 116 | 3,670 |
-| Worker sessions | 129 | 627 | 2,289 | 15,581 |
+| Worker/headless AI generation | 3.3h | 95.2h | 255.8h | 1347.8h |
+| Additive observed work | 3.4h | 100.0h | 264.8h | 3,216.4h |
+| Interactive sessions | 3 | 42 | 115 | 3,670 |
+| Worker sessions | 63 | 561 | 2,215 | 15,586 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -34,16 +34,16 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 168 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 169 days of local assistant session history (not extrapolated)._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 309,724 | 6.3M | 159.2M | 58,938.4M | 3,898.8M | 93.8% | 203 | 1,951.8h |
-| claude-sonnet-5-5 | 168,178 | 6.7M | 81.6M | 20,425.6M | 1,593.9M | 92.7% | 1,854 | 903.0h |
-| claude-opus-5-6 | 7,670 | 307K | 9.0M | 2,179.3M | 320.2M | 87.2% | 18 | 115.5h |
-| gpt-5.6-sol | 5,861 | 20.2M | 1.2M | 542.0M | 0 | 96.4% | 145 | 26.8h |
+| claude-opus-5-5 | 307,111 | 6.3M | 157.4M | 58,413.3M | 3,880.5M | 93.8% | 202 | 1,934.7h |
+| claude-sonnet-5-5 | 166,307 | 6.5M | 80.7M | 20,224.4M | 1,572.1M | 92.8% | 1,851 | 898.1h |
+| claude-opus-5-6 | 7,757 | 307K | 9.1M | 2,191.2M | 322.7M | 87.2% | 19 | 116.7h |
+| gpt-5.6-sol | 5,741 | 19.7M | 1.2M | 526.5M | 0 | 96.4% | 145 | 26.2h |
 | big-pickle | 4,357 | 9.2M | 1.0M | 293.0M | 0 | 96.9% | 9 | 14.1h |
 | claude-fable-5-2 | 3,599 | 102K | 2.7M | 1,189.4M | 87.7M | 93.1% | 2 | 43.9h |
 | flint-v1.1-free | 1,320 | 12.4M | 1.1M | 79.0M | 0 | 86.4% | 3 | 6.3h |
@@ -53,9 +53,9 @@ _AI session 365-day totals cover 168 days of local assistant session history (no
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
 | gpt-6-astra | 4 | 48K | 2K | 0 | 0 | 0.0% | 4 | 0.0h |
 | gpt-5.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **501,962** | **56.9M** | **257.1M** | **83,764.8M** | **5,907.9M** | **93.4%** | **2,234** | **3,070.2h** |
+| **Total** | **497,445** | **56.1M** | **254.5M** | **83,034.8M** | **5,870.2M** | **93.3%** | **2,231** | **3,048.9h** |
 
-_89,986.8M total tokens processed. 93.4% cache hit rate._
+_89,215.8M total tokens processed. 93.3% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -63,14 +63,14 @@ _89,986.8M total tokens processed. 93.4% cache hit rate._
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-opus-5-5 | 1,035,563 | 25.0M | 557.2M | 262,562.6M | 16,087.4M | 94.2% | 389 | 6,725.7h |
 | gpt-6.1-sol | 526,474 | 2,036.8M | 124.5M | 95,769.9M | 0 | 97.9% | 493 | 1,555.7h |
-| claude-sonnet-5-5 | 483,798 | 15.8M | 267.0M | 105,068.8M | 6,096.6M | 94.5% | 3,171 | 2,902.1h |
+| claude-sonnet-5-5 | 483,860 | 15.8M | 267.1M | 105,078.2M | 6,097.1M | 94.5% | 3,174 | 2,902.4h |
 | gpt-5.6-sol | 202,280 | 910.6M | 43.2M | 25,884.3M | 0 | 96.6% | 1,910 | 1,202.4h |
 | gpt-5.6-terra | 68,042 | 576.7M | 16.0M | 5,616.9M | 0 | 90.7% | 6,762 | 360.0h |
 | gpt-5.5 | 37,657 | 170.4M | 8.9M | 2,437.5M | 0 | 93.5% | 1,416 | 165.1h |
 | gpt-6-astra | 15,862 | 63.6M | 4.1M | 2,407.3M | 0 | 97.4% | 72 | 107.3h |
 | big-pickle | 12,922 | 44.8M | 3.1M | 910.5M | 0 | 95.3% | 15 | 102.8h |
 | gpt-6-sol | 9,158 | 36.2M | 1.8M | 3,114.7M | 0 | 98.8% | 29 | 50.6h |
-| claude-opus-5-6 | 7,670 | 307K | 9.0M | 2,179.3M | 320.2M | 87.2% | 18 | 115.5h |
+| claude-opus-5-6 | 7,757 | 307K | 9.1M | 2,191.2M | 322.7M | 87.2% | 19 | 116.7h |
 | gpt-5.6-luna | 4,190 | 41.4M | 245K | 64.7M | 0 | 60.9% | 3,539 | 10.3h |
 | claude-fable-5-2 | 3,599 | 102K | 2.7M | 1,189.4M | 87.7M | 93.1% | 2 | 43.9h |
 | gpt-6.1-terra | 2,866 | 7.0M | 383K | 270.3M | 0 | 97.4% | 4 | 8.4h |
@@ -89,9 +89,9 @@ _89,986.8M total tokens processed. 93.4% cache hit rate._
 | gpt-5.4-mini | 5 | 65K | 270 | 0 | 0 | 0.0% | 5 | 0.0h |
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
 | gpt-5.6 | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
-| **Total** | **2,415,158** | **3,951.4M** | **1,042.3M** | **508,064.9M** | **22,622.5M** | **95%** | **18,211** | **13,380.3h** |
+| **Total** | **2,415,307** | **3,951.4M** | **1,042.5M** | **508,086.1M** | **22,625.4M** | **95%** | **18,215** | **13,381.8h** |
 
-_535,681.2M total tokens processed. 95% cache hit rate._
+_535,705.5M total tokens processed. 95% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -142,7 +142,6 @@ _535,681.2M total tokens processed. 95% cache hit rate._
 - **[ultimate-multisite](https://github.com/Ultimate-Multisite/ultimate-multisite)** (Ultimate-Multisite) -- Website as a service plugin for WordPress Multisite
 - **[ultimate-multisite-ai-provider-sharing](https://github.com/Ultimate-Multisite/ultimate-multisite-ai-provider-sharing)** (Ultimate-Multisite) -- Share main-site AI providers across WordPress multisite subsites
 - **[ultimate-multisite-fluentaffiliate](https://github.com/Ultimate-Multisite/ultimate-multisite-fluentaffiliate)** (Ultimate-Multisite) -- Ultimate Multisite: FluentAffiliate Integration — recurring commission tracking for WaaS memberships
-- **[ultimate-multisite-mailster](https://github.com/Ultimate-Multisite/ultimate-multisite-mailster)** (Ultimate-Multisite) -- Mailster email marketing integration addon for Ultimate Multisite
 - **[ultimate-multisite-newsletter](https://github.com/Ultimate-Multisite/ultimate-multisite-newsletter)** (Ultimate-Multisite) -- Umbrella addon for self-hosted newsletter providers The Newsletter Plugin, MailPoet, FluentCRM, Groundhogg, Noptin — Ultimate Multisite checkout integration
 - **[ultimate-update-server-plugin](https://github.com/Ultimate-Multisite/ultimate-update-server-plugin)** (Ultimate-Multisite) -- Enable automatic updates for WordPress plugins sold as Woocommerce downloadable products
 - **[wordpress-translated-tuned-llm](https://github.com/Ultimate-Multisite/wordpress-translated-tuned-llm)** (Ultimate-Multisite) -- Fine tune models for translating plugins
@@ -228,7 +227,7 @@ _535,681.2M total tokens processed. 95% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-25 06:51 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-25 07:51 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

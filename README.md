@@ -26,7 +26,7 @@
 | Worker/headless AI generation | 3.4h | 75.1h | 249.5h | 1351.1h |
 | Additive observed work | 3.5h | 79.3h | 258.7h | 3,219.9h |
 | Interactive sessions | 3 | 13 | 114 | 3,671 |
-| Worker sessions | 87 | 526 | 2,196 | 15,667 |
+| Worker sessions | 92 | 531 | 2,201 | 15,672 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -41,9 +41,9 @@ _AI session 365-day totals cover 170 days of local assistant session history (no
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-opus-5-5 | 290,677 | 5.8M | 147.7M | 54,021.3M | 3,399.1M | 94.1% | 199 | 1,744.7h |
-| claude-sonnet-5-5 | 156,922 | 6.3M | 75.9M | 18,674.6M | 1,399.8M | 93.0% | 1,802 | 835.5h |
+| claude-sonnet-5-5 | 156,920 | 6.3M | 75.9M | 18,674.8M | 1,400.0M | 93.0% | 1,803 | 835.5h |
 | claude-opus-5-6 | 8,640 | 324K | 10.2M | 2,371.8M | 362.2M | 86.7% | 21 | 128.8h |
-| gpt-5.6-sol | 5,116 | 17.5M | 1.0M | 454.4M | 0 | 96.3% | 132 | 22.8h |
+| gpt-5.6-sol | 5,047 | 17.4M | 1.0M | 449.0M | 0 | 96.3% | 131 | 22.5h |
 | big-pickle | 4,357 | 9.2M | 1.0M | 293.0M | 0 | 96.9% | 9 | 14.1h |
 | claude-fable-5-2 | 3,599 | 102K | 2.7M | 1,189.4M | 87.7M | 93.1% | 2 | 43.9h |
 | flint-v1.1-free | 1,320 | 12.4M | 1.1M | 79.0M | 0 | 86.4% | 3 | 6.3h |
@@ -51,11 +51,11 @@ _AI session 365-day totals cover 170 days of local assistant session history (no
 | baidu/ernie-5.5-flash-preview:free | 145 | 1.3M | 41K | 8.6M | 0 | 86.4% | 1 | 0.3h |
 | claude-haiku-5-5 | 73 | 292 | 208K | 0 | 3.2M | 0.0% | 1 | 0.3h |
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
-| gpt-6-astra | 3 | 38K | 1K | 0 | 0 | 0.0% | 3 | 0.0h |
+| gpt-6-astra | 2 | 32K | 1K | 0 | 0 | 0.0% | 2 | 0.0h |
 | gpt-5.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **471,883** | **53.3M** | **241.0M** | **77,201.5M** | **5,256.0M** | **93.6%** | **2,167** | **2,804.9h** |
+| **Total** | **471,811** | **53.2M** | **240.9M** | **77,196.3M** | **5,256.2M** | **93.6%** | **2,166** | **2,804.6h** |
 
-_82,751.9M total tokens processed. 93.6% cache hit rate._
+_82,746.8M total tokens processed. 93.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -63,7 +63,7 @@ _82,751.9M total tokens processed. 93.6% cache hit rate._
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-opus-5-5 | 1,035,563 | 25.0M | 557.2M | 262,562.6M | 16,087.4M | 94.2% | 389 | 6,725.7h |
 | gpt-6.1-sol | 526,474 | 2,036.8M | 124.5M | 95,769.9M | 0 | 97.9% | 493 | 1,555.7h |
-| claude-sonnet-5-5 | 484,018 | 15.8M | 267.1M | 105,088.2M | 6,104.8M | 94.5% | 3,234 | 2,902.9h |
+| claude-sonnet-5-5 | 484,033 | 15.8M | 267.2M | 105,088.6M | 6,105.1M | 94.5% | 3,239 | 2,903.0h |
 | gpt-5.6-sol | 202,465 | 911.2M | 43.3M | 25,900.5M | 0 | 96.6% | 1,915 | 1,203.3h |
 | gpt-5.6-terra | 68,042 | 576.7M | 16.0M | 5,616.9M | 0 | 90.7% | 6,762 | 360.0h |
 | gpt-5.5 | 37,657 | 170.4M | 8.9M | 2,437.5M | 0 | 93.5% | 1,416 | 165.1h |
@@ -89,9 +89,9 @@ _82,751.9M total tokens processed. 93.6% cache hit rate._
 | gpt-5.4-mini | 5 | 65K | 270 | 0 | 0 | 0.0% | 5 | 0.0h |
 | claude-opus-4-7 | 4 | 24 | 4K | 0 | 141K | 0.0% | 1 | 0.0h |
 | gpt-5.6 | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
-| **Total** | **2,416,533** | **3,952.0M** | **1,043.6M** | **508,293.0M** | **22,672.6M** | **95%** | **18,282** | **13,395.3h** |
+| **Total** | **2,416,548** | **3,952.0M** | **1,043.6M** | **508,293.4M** | **22,672.9M** | **95%** | **18,287** | **13,395.3h** |
 
-_535,961.4M total tokens processed. 95% cache hit rate._
+_535,962.1M total tokens processed. 95% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -227,7 +227,7 @@ _535,961.4M total tokens processed. 95% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-26 14:51 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-26 15:51 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->

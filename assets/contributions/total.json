@@ -1,10 +1,10 @@
 {
   "schema": "aidevops.total-contributions/v1",
   "user": "superdav42",
-  "updated": "2026-12-28",
-  "through": "2026-12-27",
+  "updated": "2026-12-29",
+  "through": "2026-12-28",
   "metric": "GitHub contributionCalendar.totalContributions",
-  "total": 36719,
+  "total": 36869,
   "months": [
     {
       "month": "2012-03",
@@ -893,8 +893,8 @@
     },
     {
       "month": "2026-12",
-      "total": 2441,
-      "cumulative": 36719
+      "total": 2591,
+      "cumulative": 36869
     }
   ]
 }
